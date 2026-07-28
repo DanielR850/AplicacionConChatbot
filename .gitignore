@@ -1,0 +1,12 @@
+.env
+clave.key
+utils/clave.key
+db/DBS/
+temp/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+Reporte_*.pdf
+Reporte_*.xlsx
